@@ -1,5 +1,3 @@
-# Variables
-
 ## Types
 
 There are two types of variables, *strings* and *integers*. The type is not defined but determined automatically based on if the assigned value is a number or is text inside of quotes. 
